@@ -1,1 +1,3 @@
-Welcome to the jetlag wiki!
+Welcome!
+
+See the [cheat sheet](DevCheatSheet) when developing or the [guidelines](DevGuidelines)
