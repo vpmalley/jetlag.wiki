@@ -1,0 +1,1 @@
+This page lists all routes and what is expected for each of them, with the conditions.
