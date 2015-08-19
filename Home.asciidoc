@@ -1,4 +1,4 @@
 Welcome!
 
 See the [cheat sheet](DevCheatSheet) when developing or the [guidelines](DevGuidelines)
-https://github.com/vpmalley/jetlag/wiki/DevCheatSheet[cheat sheet]
+/DevCheatSheet[cheat sheet]
