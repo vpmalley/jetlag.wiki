@@ -20,8 +20,8 @@ Then there are the seeders. A second command fills the tables with dummy data. T
 I often get an error indicating Laravel did not find the class I referenced, even when I included the class with the right namespace, it is defined with the right namespace,  and all this. I usually solve the issue by running `composer dumpautoload` in /jetlag/Laravel  folder.
 
 # Node and npm
-Front-side third components are handled with Elixir, meaning we need node and npm running and up-to-date. 
-Use `node -v` to check that the version is > 0.10.32 (if not installed,[NodeJS](https://nodejs.org/) website is a good place to start)
-Use `npm install npm -g` to update the version of npm
-Use `npm -v` to check the version is > 2.1.8 ([NPM website](https://www.npmjs.com/))
-Run `npm install` to install all components required by the app (it reads the package.json file)
+Front-side third components are handled with Elixir, meaning we need node and npm running and up-to-date.  
+Use `node -v` to check that the version is > 0.10.32 (if not installed,[NodeJS](https://nodejs.org/) website is a good place to start)  
+Use `npm install npm -g` to update the version of npm  
+Use `npm -v` to check the version is > 2.1.8 ([NPM website](https://www.npmjs.com/))  
+Run `npm install` to install all components required by the app (it reads the package.json file)  
