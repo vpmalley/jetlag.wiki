@@ -1,4 +1,4 @@
-# DevGuidelines #
+# DevGuidelines - Server side #
 This doc gathers a few guidelines to make our code homogenous and easier to read. The guidelines may be changed if they are not good.
 
 # Routing
