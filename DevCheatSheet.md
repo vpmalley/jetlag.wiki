@@ -25,3 +25,10 @@ Use `node -v` to check that the version is > 0.10.32 (if not installed,[NodeJS](
 Use `npm install npm -g` to update the version of npm  
 Use `npm -v` to check the version is > 2.1.8 ([NPM website](https://www.npmjs.com/))  
 Run `npm install` to install all components required by the app (it reads the package.json file)  
+
+# Gulp
+All the different static resources (JS files, images, LESS stylesheets, fonts,...) are supposed to be in the /resources directory. But the app is actually reading them from /public. The `gulpfile.js`file is made to _compile_ those resources.
+
+It is responsible of concatenating and minifying the JS files, compiling the LESS file into CSS files, and copying the other static resrouces.
+
+To do so: either run the command `gulp` every time you make a change or run `gulp watch` which will watch for the changes by itself (seems buggy on Windows).
