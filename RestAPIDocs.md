@@ -1,14 +1,11 @@
 Here is a brief description of the REST API endpoints.
 
-Articles:
+# Articles
 
-/api/article/
-properties:
-  title: string
-  descriptionText: string
-  authorUserIds: array of numbers
-  isDraft: boolean
-  descriptionMedia:
-    id: number
-    url: string
-    title: string
+## /api/article/
+Properties:
+* **title**: string
+* **descriptionText**: string
+* **authorUserIds**: array of integers
+* **isDraft**: boolean
+* **descriptionMedia**: **id**: integer, **url**: string, **title**: string  
