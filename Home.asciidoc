@@ -1,3 +1,3 @@
 Welcome!
 
-See the https://github.com/vpmalley/jetlag/wiki/DevCheatSheet[cheat sheet] when developing or the https://github.com/vpmalley/jetlag/wiki/DevGuidelines[guidelines]
+See the https://github.com/vpmalley/jetlag/wiki/DevCheatSheet[cheat sheet] when developing or the https://github.com/vpmalley/jetlag/wiki/DevGuidelines---Server-side[guidelines]
