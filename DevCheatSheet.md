@@ -16,6 +16,9 @@ To deploy the schema using the migrations defined (the right way to do it since 
 ## filling the tables
 Then there are the seeders. A second command fills the tables with dummy data. This is based on Laravel seeders. The command to fill the tables is `php artisan db:seed`. If you run it multiple times it will add new entries. It is very useful but it is also useful to test the website when the tables are empty.
 
+# run the tests
+For the server side, go to the Laravel folder and run `phpunit`. No DB setup is necessary.
+
 # class not found error
 I often get an error indicating Laravel did not find the class I referenced, even when I included the class with the right namespace, it is defined with the right namespace,  and all this. I usually solve the issue by running `composer dumpautoload` in /jetlag/Laravel  folder.
 
