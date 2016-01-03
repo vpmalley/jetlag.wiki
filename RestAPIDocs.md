@@ -7,6 +7,7 @@ current version: 0.1
 ## /api/0.1/articles/
 Properties:
 * **id**: number (provided when reading from the server or to provide when reading/updating/deleting)
+* **url**: string (url of the web page, provided when reading from the server, not modifiable)
 * **title**: string
 * **descriptionText**: string (optional)
 * **authorUserIds**: array of AuthorUser (optional)
