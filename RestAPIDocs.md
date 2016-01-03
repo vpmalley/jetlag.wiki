@@ -1,11 +1,31 @@
-Here is a brief description of the REST API endpoints.
+Here is a brief description of the REST API endpoints, which is a copy of the RAML documents, available at the root of the repo.
+
+current version: 0.1
 
 # Articles
 
-## /api/article/
+## /api/0.1/articles/
 Properties:
+* **id**: number (provided when reading from the server or to provide when reading/updating/deleting)
 * **title**: string
-* **descriptionText**: string
-* **authorUserIds**: array of integers
-* **isDraft**: boolean
-* **descriptionMedia**: **id**: integer, **url**: string, **title**: string  
+* **descriptionText**: string (optional)
+* **authorUserIds**: array of AuthorUser (optional)
+* **isDraft**: boolean (optional)
+* **isPublic**: boolean (optional)
+* **descriptionMedia**: a Picture (optional)
+
+# Pictures
+
+Properties:
+* **id**: number (provided when reading from the server or to provide when reading/updating/deleting)
+* **title**: string
+* **smallUrl**: string
+* **mediumUrl**: string
+* **bigUrl**: string
+
+# AuthorUser
+
+Usually presented as an object (e.g. {"1" : "writer"} for user 1 is writer of an article)
+Properties:
+* **id**: number (provided when reading from the server or to provide when reading/updating/deleting)
+* **role**: string (one of 'reader', 'writer', 'owner')
