@@ -1,6 +1,28 @@
 # DevCheatSheet #
 This doc is for homestead but can be useful nonetheless, especially for the artisan commands.
 
+# Installation
+
+## recommended configuration
+Laravel framework version: 5.1
+Vagrant box: laravel/homestead (`git clone -b 2.0 https://github.com/laravel/homestead.git`, the last versions being for PHP7)
+Virtual machine provider: oracle virtualbox
+PHP version: 5.4
+
+## possible errors
+
+### mcrypt
+mcrypt is an encryption library used by the Laravel framework and may not be installed with Homestead. To check that, run `php --info | grep mcrypt`. If no lines are returned, the library is not installed. You will then need to install it by hand by running `sudo apt-get install php5-mcrypt`.
+
+### bootstrap/cache directory error
+When running `composer install`, you might encounter an error saying some files are missing in the bootstrap/cache directory. Check your directory tree and if there is no bootstrap/cache directory, create an empty one, re-run `composer` and the error should have gone.
+
+### 'EPROTO: protocol error, symlink' with npm install
+If you're using vagrant on top of Windows, when running `npm install`, you might encounter an `EPROTO: protocol error, symlink...` error. This is because Windows does not know about symlink and you should run `npm install --no-bin-links` instead.
+
+### Still nothing displayed ?
+Check that you've not forgotten to run `gulp` ;-)
+
 # start vm
 To start up the vm, run `vagrant up`. To shut it down (and use it again later ), run `vagrant halt`. To access the vm, one it is up, run `vagrant ssh` or ssh to the displayed ip at startup. 
 
