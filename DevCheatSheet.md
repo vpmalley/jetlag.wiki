@@ -4,10 +4,10 @@ This doc is for homestead but can be useful nonetheless, especially for the arti
 # Installation
 
 ## recommended configuration
-Laravel framework version: 5.1
-Vagrant box: laravel/homestead (`git clone -b 2.0 https://github.com/laravel/homestead.git`, the last versions being for PHP7)
-Virtual machine provider: oracle virtualbox
-PHP version: 5.4
+* Laravel framework version: 5.1
+* Vagrant box: laravel/homestead (`git clone -b 2.0 https://github.com/laravel/homestead.git`, the last versions being for PHP7)
+* Virtual machine provider: oracle virtualbox
+* PHP version: 5.4
 
 ## possible errors
 
