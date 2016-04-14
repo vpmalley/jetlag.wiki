@@ -28,6 +28,7 @@ To start up the vm, run `vagrant up`. To shut it down (and use it again later ),
 
 # access db
 In homestead, the DB is set up and named 'homestead'. It is possible to access it (from inside the vm) using the command `mysql -u homestead -p homestead` (i.e. log in as user 'homestead' into db 'homestead' using a password). By default, the password is 'secret'. Once in mysql, useful queries (so far for me) are the SELECT * FROM mytable or DROP IF EXISTS mytable.
+Don't forget the `show tables;` query in mySQL which displays all the existing tables.
 
 # artisan
 ## deploying the schema
