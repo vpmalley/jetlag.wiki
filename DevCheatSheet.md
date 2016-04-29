@@ -20,6 +20,8 @@ When running `composer install`, you might encounter an error saying some files 
 ### 'EPROTO: protocol error, symlink' with npm install
 If you're using vagrant on top of Windows, when running `npm install`, you might encounter an `EPROTO: protocol error, symlink...` error. This is because Windows does not know about symlink and you should run `npm install --no-bin-links` instead.
 
+Also check this StackOverflow answer: http://stackoverflow.com/a/33188475/3410584
+
 ### Still nothing displayed ?
 Check that you've not forgotten to run `gulp` ;-)
 
