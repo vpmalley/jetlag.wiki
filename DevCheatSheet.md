@@ -37,7 +37,10 @@ Don't forget the `show tables;` query in mySQL which displays all the existing t
 ## deploying the schema
 Artisan is actually run quite often to set up the db, when deploying the schema or when testing.
 Inside the vm, in the folder that matches /jetlag/Laravel, you can run any `php artisan ...` command that may be useful.
-To deploy the schema using the migrations defined (the right way to do it since it is reproducible), run `php artisan migrate`. If you already have the tables set up, run `php artisan migrate:reset` to remove the tables and their content or `php artisan migrate:refresh` to reset and redeploy the tables (with loss of all data).
+
+- run `php artisan migrate` to deploy the schema using the migrations defined (the right way to do it since it is reproducible)
+- run `php artisan migrate:reset` to remove the tables and their content if you already have the tables set up or
+- run `php artisan migrate:refresh` to reset and redeploy the tables (with loss of all data).
 
 ## filling the tables
 Then there are the seeders. A second command fills the tables with dummy data. This is based on Laravel seeders. The command to fill the tables is `php artisan db:seed`. If you run it multiple times it will add new entries. It is very useful but it is also useful to test the website when the tables are empty.
