@@ -1,5 +1,5 @@
 Articles can be public or private. Public articles are visible by anyone, connected or not.
-Private articles, so far, are visible only by the members designated as *readers*, "writers" and "owners" (A writer is a reader, and an owner is a writer and reader). 
+Private articles, so far, are visible only by the members designated as *readers*, *writers* and *owners* of this article (A *writer* is a *reader*, and an *owner* is a *writer* and *reader*). 
 
 Private articles can be written (i.e. updated in CRUD language) by any writer (or owner).
 
