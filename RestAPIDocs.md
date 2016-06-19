@@ -12,8 +12,8 @@ Properties:
 * **descriptionText**: string (optional)
 * **authorUserIds**: array of AuthorUser (optional)
 * **isDraft**: boolean (optional)
-* **isPublic**: boolean (optional)
-* **descriptionMedia**: a Picture (optional)
+* **isPublic**: boolean (optional), whether everyone (even disconnected) can see the article
+* **descriptionMedia**: a Picture (optional) to describe the article
 
 # Pictures
 
