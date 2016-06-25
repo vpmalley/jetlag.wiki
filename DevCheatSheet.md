@@ -17,6 +17,9 @@ mcrypt is an encryption library used by the Laravel framework and may not be ins
 ### bootstrap/cache directory error
 When running `composer install`, you might encounter an error saying some files are missing in the bootstrap/cache directory. Check your directory tree and if there is no bootstrap/cache directory, create an empty one, re-run `composer` and the error should have gone.
 
+### failed to open stream: Permission denied
+Try `sudo composer install`
+
 ### 'EPROTO: protocol error, symlink' with npm install
 If you're using vagrant on top of Windows, when running `npm install`, you might encounter an `EPROTO: protocol error, symlink...` error. This is because Windows does not know about symlink and you should run `npm install --no-bin-links` instead.
 
