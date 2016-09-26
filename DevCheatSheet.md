@@ -28,6 +28,10 @@ Also check this StackOverflow answer: http://stackoverflow.com/a/33188475/341058
 ### Still nothing displayed ?
 Check that you've not forgotten to run `gulp` ;-)
 
+### On search: The database file cannot be open
+
+The storage path (returned by `storage_path()`) is not writable by the user. There is an environment variable called SEARCH_INDEX_LOC. If set, this path will be used for storing indices files (and you should create that folder and have the correct rights on it). If not, the storage_path() will be used.
+
 # start vm
 To start up the vm, run `vagrant up`. To shut it down (and use it again later ), run `vagrant halt`. To access the vm, one it is up, run `vagrant ssh` or ssh to the displayed ip at startup. 
 
