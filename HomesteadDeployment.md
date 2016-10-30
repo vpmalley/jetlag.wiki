@@ -7,12 +7,12 @@ Using [Laravel Homestead](https://laravel.com/docs/5.1/homestead) is helpful as 
 * PHP version: 5.4
 
 # Download the environment configuration file
-The `.env` file should be downloaded and placed in the Laravel folder of the repo. This should not be committed.
+The [`.env`](https://github.com/vpmalley/jetlag/blob/201601-creators/examples/.env) file should be downloaded and placed in the Laravel folder of the repo. This should not be committed.
 
 # Start VM
 To start up the vm, run `vagrant up`. To shut it down (and use it again later ), run `vagrant halt`. To access the vm, one it is up, run `vagrant ssh` or ssh to the displayed ip at startup.
 
-You'd better use the `after.sh` script provided to automatically deploy all that is needed, all steps are described in this page.
+You'd better use the [`after.sh`](https://github.com/vpmalley/jetlag/blob/201601-creators/examples/after.sh) script provided to automatically deploy all that is needed, all steps are described in this page.
 
 # Required folders
 A cache folder is needed in the bootstrap folder: `mkdir -p /home/vagrant/jetlag/bootstrap/cache`.
