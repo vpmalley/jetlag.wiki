@@ -1,1 +1,1 @@
-This page lists all routes and what is expected for each of them, with the conditions.
+We use `pretty-routes` (https://github.com/garygreen/pretty-routes) and so a complete list of the existing routes, as well as their controller, can be found at `/routes` when running the app.
