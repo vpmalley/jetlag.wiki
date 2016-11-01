@@ -16,7 +16,7 @@ First we need a token to log in. Execute the request `GET auth/login` and in the
 
 ## `POST auth/login` to log in
 form-data with the key/value pairs:
-* _token : <value>
+* _token : the copied value
 * email : jetlag@yopmail.com
 * password : secret
 
@@ -33,8 +33,8 @@ Display the json payload of an article by trying any article. Some might end up 
 ## `POST api/0.1/pix/upload`
 
 form-data with the key/value pairs:
-* picture_id : <picture_id>
-* picture_file : <the file to upload>
+* picture_id : the id of the already-created picture
+* picture_file : the file to upload
 
 Uploads the picture that is linked in the request. The expected json payload of the response should contain the two keys:
 * picture_id
