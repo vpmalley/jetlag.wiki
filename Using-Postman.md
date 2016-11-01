@@ -30,6 +30,10 @@ Test you are actually logged in with the following request.
 
 Display the json payload of an article by trying any article id. Some requests might end up on a page saying you are not authorised to access content, because the rights on articles are randomly generated. Many articles should be accessible.
 
+# CSRF token
+
+Unfortunately, it is not clear how to deal with the CSRF tokens with Postman. So far, the best is to disable the CSRF token check on the Laravel endpoints for development. See [the Laravel doc](https://laravel.com/docs/5.3/csrf) to figure how to disable the checks.
+
 # Upload a picture
 
 ## `POST api/0.1/pix/upload`
