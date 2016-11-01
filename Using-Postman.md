@@ -38,7 +38,7 @@ form-data with the key/value pairs:
 * picture_id : the id of the already-created picture
 * picture_file : the file to upload
 
-Uploads the picture that is linked in the request. The expected json payload of the response should contain the two keys:
+Upload a picture by importing it in the request. The expected json payload of the response should contain the two keys:
 * picture_id
 * url
 
