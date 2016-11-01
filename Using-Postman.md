@@ -28,7 +28,7 @@ Test you are actually logged in with the following request.
 
 ## `GET api/0.1/articles/{id}`
 
-Display the json payload of an article by trying any article. Some might end up in a page saying you are not authorised, because the rights on articles are randomly generated. Many articles should be accessible.
+Display the json payload of an article by trying any article id. Some requests might end up on a page saying you are not authorised to access content, because the rights on articles are randomly generated. Many articles should be accessible.
 
 # Upload a picture
 
