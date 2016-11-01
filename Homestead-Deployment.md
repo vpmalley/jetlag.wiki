@@ -12,7 +12,7 @@ The [`.env`](https://github.com/vpmalley/jetlag/blob/201601-creators/examples/.e
 # Start VM
 To start up the vm, run `vagrant up`. To shut it down (and use it again later ), run `vagrant halt`. To access the vm, one it is up, run `vagrant ssh` or ssh to the displayed ip at startup.
 
-You'd better use the [`after.sh`](https://github.com/vpmalley/jetlag/blob/201601-creators/examples/after.sh) script provided to automatically deploy all that is needed, all steps are described in this page.
+You'd better use the [`after.sh`](https://github.com/vpmalley/jetlag/blob/201601-creators/examples/after.sh) script provided to automatically deploy all that is needed, all steps are described in this page. Put that file in the `~/.homestead` folder if you use Linux (or in the folder where the file `Homestead.yaml` is copied when you run `init.sh` at the time of installation).
 
 # Required folders
 A cache folder is needed in the bootstrap folder: `mkdir -p /home/vagrant/jetlag/bootstrap/cache`.
