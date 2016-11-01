@@ -12,7 +12,7 @@ For the following, the DB is populated with fake data, with the DB seeders. Run 
 
 ## `GET auth/login` to retrieve the token
 
-First we need a token to log in. Execute the request `GET auth/login` and in the response preview, find the hidden input of the login form for the `_token` key and copy its value.
+First we need a token to log in. Execute the request `GET auth/login` and in the response body, find the hidden input of the login form for the `_token` key and copy its value.
 
 ## `POST auth/login` to log in
 form-data with the key/value pairs:
