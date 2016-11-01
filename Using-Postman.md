@@ -4,16 +4,27 @@ First, get the [Postman Chrome app](https://www.getpostman.com/) and the [Postma
 
 Once you open Postman, click at the top on the Interceptor icon (it looks like a satellite - I find) to turn it on.
 
+I shared [a Postman collection of calls](https://www.getpostman.com/collections/f6bf6fa01335bcb93b76) to be used in the following.
+
+For the following, the DB is populated with fake data, with the DB seeders. Run `php artisan db:seed` to populate the DB. There are multiple users, but there will always be a user with the credentials jetlag@yopmail.com/secret.
+
 # Logging in
 
 ## `GET auth/login` to retrieve the token
 
+First we need a token to log in. Execute the request `GET auth/login` and in the response preview, find the hidden input of the login form for the `_token` key and copy its value.
+
 ## `POST auth/login` to log in
+
+Then open the POST login request, and paste the value of the token in the form `_token` key/value pair. Execute the request. You should be logged in and redirected to the home page. Test it with the following request.
 
 # Display an article REST payload
 
 ## `GET api/0.1/articles/{id}`
 
+Display the json payload of an article by trying any article. Some might end up in a page saying you are not authorised, because the rights on articles are randomly generated. Many articles should be accessible.
+
 # Upload a picture
 
 ## `POST api/0.1/pix/upload`
+
