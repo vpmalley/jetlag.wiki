@@ -15,6 +15,10 @@ For the following, the DB is populated with fake data, with the DB seeders. Run 
 First we need a token to log in. Execute the request `GET auth/login` and in the response preview, find the hidden input of the login form for the `_token` key and copy its value.
 
 ## `POST auth/login` to log in
+form-data with the key/value pairs:
+* _token : <value>
+* email : jetlag@yopmail.com
+* password : secret
 
 Then open the POST login request, and paste the value of the token in the form `_token` key/value pair. Execute the request. You should be logged in and redirected to the home page. Test it with the following request.
 
@@ -27,4 +31,14 @@ Display the json payload of an article by trying any article. Some might end up 
 # Upload a picture
 
 ## `POST api/0.1/pix/upload`
+
+form-data with the key/value pairs:
+* picture_id : <picture_id>
+* picture_file : <the file to upload>
+
+Uploads the picture that is linked in the request. The expected json payload of the response should contain the two keys:
+* picture_id
+* url
+
+
 
