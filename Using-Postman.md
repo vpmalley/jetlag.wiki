@@ -20,7 +20,9 @@ form-data with the key/value pairs:
 * email : jetlag@yopmail.com
 * password : secret
 
-Then open the POST login request, and paste the value of the token in the form `_token` key/value pair. Execute the request. You should be logged in and redirected to the home page. Test it with the following request.
+Then open the POST login request, and paste the value of the token in the form `_token` key/value pair. Execute the request. You should be logged in and redirected to the home page. 
+
+Test you are actually logged in with the following request.
 
 # Display an article REST payload
 
