@@ -43,9 +43,7 @@ form-data with the key/value pairs:
 * file : the file to upload
 * caption : the new caption (optional)
 
-Upload a picture by importing it in the request. The expected json payload of the response should contain the two keys:
-* picture_id
-* url
+Upload a picture by importing it in the request. The expected json payload of the response should contain the entire picture description, including the newly uploaded picture as the `big_url` ojbect.
 
 
 
