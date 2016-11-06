@@ -8,7 +8,7 @@ current version: 0.1
 Properties:
 * **id**: number (provided when reading from the server or to provide when reading/updating/deleting)
 * **url**: string (url of the web page, provided when reading from the server, not modifiable)
-* **title**: string
+* **title**: string (optional at creation, not at update time)
 * **descriptionText**: string (optional)
 * **authorUserIds**: array of AuthorUser (optional)
 * **isDraft**: boolean (optional)
