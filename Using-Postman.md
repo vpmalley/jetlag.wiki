@@ -39,8 +39,9 @@ Unfortunately, it is not clear how to deal with the CSRF tokens with Postman. So
 ## `POST api/0.1/pix/upload`
 
 form-data with the key/value pairs:
-* picture_id : the id of the already-created picture
-* picture_file : the file to upload
+* id : the id of the already-created picture (a missing picture will return 404)
+* file : the file to upload
+* caption : the new caption (optional)
 
 Upload a picture by importing it in the request. The expected json payload of the response should contain the two keys:
 * picture_id
