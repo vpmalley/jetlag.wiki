@@ -22,8 +22,9 @@ If you're using vagrant on top of Windows, when running `npm install`, you might
 
 Also check this StackOverflow answer: http://stackoverflow.com/a/33188475/3410584
 
-### Still nothing displayed ?
-Check that you've not forgotten to run `gulp` ;-)
+### Build process
+Nothing displayed ?  
+You need to run `bower install` to get the front-side libraries, then the gulp task (just run `gulp`) to build the whole thing. Then you should see something after refreshing the page.
 
 ### On search: The database file cannot be open
 
